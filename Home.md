@@ -9,4 +9,5 @@ En este espacio documentaremos todo el progreso de nuestro caso de estudio para 
 
 ## Descripción del Proyecto
 ## Alcance del proyecto
-## Características principales
+## Promesas de valor
+## Stakeholders
