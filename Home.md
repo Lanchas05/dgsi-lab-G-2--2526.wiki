@@ -6,3 +6,6 @@ En este espacio documentaremos todo el progreso de nuestro caso de estudio para 
 * Álvaro Dueñas Peula
 * Daniel Moreno Pleite
 * Félix Enrique Cabanillas Prudencio
+
+## Descripción del Proyecto
+## Características principales
