@@ -8,4 +8,5 @@ En este espacio documentaremos todo el progreso de nuestro caso de estudio para 
 * Félix Enrique Cabanillas Prudencio
 
 ## Descripción del Proyecto
+## Descripción del proyecto
 ## Características principales
